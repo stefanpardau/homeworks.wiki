@@ -1,7 +1,7 @@
 ```
 Author: stefstack
-Branch: example-task
-Commit: 194ea422bb2d2df4c06bbf73dff6327049dee263
+Branch: task_1
+Commit: c4662de2b2b1312fd1b6a9543df6233c6acf29cb
 ```
 # Test results
 | Homework Name | Task Name | Test Name | Result |
